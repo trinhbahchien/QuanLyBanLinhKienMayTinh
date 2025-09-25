@@ -1,0 +1,44 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code DATA\\VisualStudio DATA\\VisualBasic\\QuanLyBanLinhKienPC\\QuanLyBanLKMayTinh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71BB67FE-3558-4BE0-B278-31794ECCAE35}|QuanLyBanLKMayTinh\\QuanLyBanLKMayTinh.vbproj|d:\\code data\\visualstudio data\\visualbasic\\quanlybanlinhkienpc\\quanlybanlkmaytinh\\quanlybanlkmaytinh\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{71BB67FE-3558-4BE0-B278-31794ECCAE35}|QuanLyBanLKMayTinh\\QuanLyBanLKMayTinh.vbproj|solutionrelative:quanlybanlkmaytinh\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 286,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "D:\\Code DATA\\VisualStudio DATA\\VisualBasic\\QuanLyBanLinhKienPC\\QuanLyBanLKMayTinh\\QuanLyBanLKMayTinh\\Form1.vb",
+              "RelativeDocumentMoniker": "QuanLyBanLKMayTinh\\Form1.vb",
+              "ToolTip": "D:\\Code DATA\\VisualStudio DATA\\VisualBasic\\QuanLyBanLinhKienPC\\QuanLyBanLKMayTinh\\QuanLyBanLKMayTinh\\Form1.vb [Design]",
+              "RelativeToolTip": "QuanLyBanLKMayTinh\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-23T13:19:14.936Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
