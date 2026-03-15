@@ -4,8 +4,7 @@ Imports Microsoft.Data.SqlClient
 Public Class HOADON
     Dim WithEvents pd As New PrintDocument()
     ' Chuỗi kết nối SQL Server
-    Private connectionString As String = "Data Source=LAPTOP-O4OBN4QF\SQLEXPRESS;Initial Catalog=QuanLyBanLKPC;Integrated Security=True;TrustServerCertificate=True"
-
+    Private connectionString As String = "Server=26.130.70.136,1433;Database=QuanLyBanLKPC;User Id=dbuser;Password=123456;TrustServerCertificate=True;"
     ' === FORM EVENTS ===
 
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load

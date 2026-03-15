@@ -2,8 +2,7 @@
 
 Public Class KHOLK
     ' Chuỗi kết nối đến SQL Server Express
-    Private connectionString As String = "Server=LAPTOP-O4OBN4QF\SQLEXPRESS;Database=QuanLyBanLKPC;Trusted_Connection=True;TrustServerCertificate=True;"
-
+    Private connectionString As String = "Server=26.130.70.136,1433;Database=QuanLyBanLKPC;User Id=dbuser;Password=123456;TrustServerCertificate=True;"
     Private Sub KHOLK_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         ' Thiết lập Interval cho Timer là 1000ms (1 giây)
         tmrGio.Interval = 10

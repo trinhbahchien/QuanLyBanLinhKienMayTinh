@@ -230,7 +230,7 @@ Partial Class KHOLK
         Me.Controls.Add(Me.btnTHOAT)
         Me.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
         Me.Name = "KHOLK"
-        Me.Text = "KHOLK"
+        Me.Text = "Quản lý kho hàng"
         CType(Me.dgvLK, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()

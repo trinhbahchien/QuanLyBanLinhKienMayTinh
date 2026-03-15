@@ -328,7 +328,7 @@ Partial Class KHACHHANG
         Me.Controls.Add(Me.dgvKH)
         Me.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
         Me.Name = "KHACHHANG"
-        Me.Text = "KHACHHANG"
+        Me.Text = "Quản lý khách hàng"
         CType(Me.dgvKH, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.dgvXHCT, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)

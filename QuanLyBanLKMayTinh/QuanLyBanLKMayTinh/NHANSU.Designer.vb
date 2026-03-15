@@ -328,7 +328,7 @@ Partial Class NHANSU
         Me.Controls.Add(Me.dgvNS)
         Me.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
         Me.Name = "NHANSU"
-        Me.Text = "NHANSU"
+        Me.Text = "Quản lý nhân sự"
         CType(Me.dgvNS, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.dgvMACV, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)

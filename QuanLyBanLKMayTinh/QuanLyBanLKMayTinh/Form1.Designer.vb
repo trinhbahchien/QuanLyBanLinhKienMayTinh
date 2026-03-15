@@ -23,6 +23,7 @@ Partial Class Form1
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Form1))
         Me.Label1 = New System.Windows.Forms.Label()
         Me.btnNS = New System.Windows.Forms.Button()
         Me.btnLK = New System.Windows.Forms.Button()
@@ -39,7 +40,7 @@ Partial Class Form1
         Me.Label1.Font = New System.Drawing.Font("Segoe UI", 19.8!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.Location = New System.Drawing.Point(12, 7)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(603, 46)
+        Me.Label1.Size = New System.Drawing.Size(583, 45)
         Me.Label1.TabIndex = 0
         Me.Label1.Text = "QUẢN LÝ BÁN LINH KIỆN MÁY TÍNH"
         '
@@ -124,9 +125,10 @@ Partial Class Form1
         Me.Controls.Add(Me.btnLK)
         Me.Controls.Add(Me.btnNS)
         Me.Controls.Add(Me.Label1)
+        Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
         Me.Name = "Form1"
-        Me.Text = "Form1"
+        Me.Text = "Computer Parts Manager"
         Me.ResumeLayout(False)
         Me.PerformLayout()
 

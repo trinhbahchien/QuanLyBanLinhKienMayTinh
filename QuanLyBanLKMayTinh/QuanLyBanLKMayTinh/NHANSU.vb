@@ -8,8 +8,7 @@ Imports Microsoft.Data.SqlClient
 Public Class NHANSU
 
     ' Chuỗi kết nối đến SQL Server Express
-    Private connectionString As String = "Server=LAPTOP-O4OBN4QF\SQLEXPRESS;Database=QuanLyBanLKPC;Trusted_Connection=True;TrustServerCertificate=True;"
-
+    Private connectionString As String = "Server=26.130.70.136,1433;Database=QuanLyBanLKPC;User Id=dbuser;Password=123456;TrustServerCertificate=True;"
     ' Khi form load, gọi hàm LoadNhanSu để lấy dữ liệu
     Private Sub NHANSU_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         LoadNhanSu()

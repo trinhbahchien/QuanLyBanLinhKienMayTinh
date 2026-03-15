@@ -1,9 +1,27 @@
-﻿Public Class Form1
-    Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        ' Thiết lập Interval cho Timer là 1000ms (1 giây)
-        tmrGio.Interval = 10
+﻿Imports System.Data.SqlClient
+Public Class Form1
+    Private Function CheckDatabaseConnection() As Boolean
+        Dim connectionString As String = "Server=26.130.70.136,1433;Database=QuanLyBanLKPC;User Id=dbuser;Password=123456;TrustServerCertificate=True;"
 
-        ' Bắt đầu Timer
+        Try
+            Using conn As New SqlConnection(connectionString)
+                conn.Open()
+                conn.Close()
+            End Using
+            Return True
+        Catch ex As Exception
+            Return False
+        End Try
+    End Function
+    Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        If Not CheckDatabaseConnection() Then
+            MessageBox.Show("Không thể kết nối đến Database. Vui lòng kiểm tra VPN hoặc Server!", "Lỗi kết nối", MessageBoxButtons.OK, MessageBoxIcon.Error)
+            Application.Exit()
+            Return
+        End If
+
+        ' Thiết lập Timer
+        tmrGio.Interval = 1000
         tmrGio.Start()
     End Sub
     Private Sub btnThoat_Click(sender As Object, e As EventArgs) Handles btnThoat.Click

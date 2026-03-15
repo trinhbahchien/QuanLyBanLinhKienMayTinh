@@ -509,7 +509,7 @@ Partial Class HOADON
         Me.Controls.Add(Me.btnTHOAT)
         Me.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
         Me.Name = "HOADON"
-        Me.Text = "HOADON"
+        Me.Text = "Quản lý hoá đơn"
         CType(Me.dgvHOADON, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.dgvCTHD, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
